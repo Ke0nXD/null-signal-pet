@@ -1,0 +1,484 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-05-08T18:06:57.987331+00:00",
+  "run_dir": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run",
+  "primary_generation_skill": "$imagegen",
+  "jobs": [
+    {
+      "id": "base",
+      "kind": "base-pet",
+      "status": "complete",
+      "prompt_file": "prompts/base-pet.md",
+      "input_images": [],
+      "output_path": "decoded/base.png",
+      "depends_on": [],
+      "generation_skill": "$imagegen",
+      "requires_grounded_generation": false,
+      "allow_prompt_only_generation": true,
+      "recording_owner": "parent",
+      "source_path": "C:\\Users\\keverson.araujo\\.codex\\generated_images\\019e08c3-ca50-7523-87b1-88c3d873c0e2\\ig_026852eae4d3375a0169fe260c7254819a830ba8a40d657186.png",
+      "source_provenance": "built-in-imagegen",
+      "source_sha256": "68c8a6f0c689dda059a8b589829672ce8fc40a919c13d747c2a422a273d7a2d2",
+      "output_sha256": "68c8a6f0c689dda059a8b589829672ce8fc40a919c13d747c2a422a273d7a2d2",
+      "completed_at": "2026-05-08T18:08:51.477066+00:00",
+      "metadata": {
+        "width": 1204,
+        "height": 1306,
+        "mode": "RGB",
+        "format": "PNG"
+      },
+      "canonical_reference_path": "references\\canonical-base.png"
+    },
+    {
+      "id": "idle",
+      "kind": "row-strip",
+      "status": "complete",
+      "prompt_file": "prompts/rows/idle.md",
+      "input_images": [
+        {
+          "path": "references/layout-guides/idle.png",
+          "role": "layout guide for 6 frame slots; use for spacing only, do not copy guide lines"
+        },
+        {
+          "path": "references/canonical-base.png",
+          "role": "canonical identity reference"
+        },
+        {
+          "path": "decoded/base.png",
+          "role": "approved base pet"
+        }
+      ],
+      "output_path": "decoded/idle.png",
+      "depends_on": [
+        "base"
+      ],
+      "generation_skill": "$imagegen",
+      "requires_grounded_generation": true,
+      "allow_prompt_only_generation": false,
+      "identity_reference_paths": [
+        "references/canonical-base.png",
+        "decoded/base.png"
+      ],
+      "parallelizable_after": [
+        "base"
+      ],
+      "mirror_policy": {},
+      "recording_owner": "parent",
+      "source_path": "C:\\Users\\keverson.araujo\\.codex\\generated_images\\019e08ca-4764-7aa2-8da7-9718e19b441b\\ig_0e5d1537e717b8bb0169fe278a94e481989eb0ba37179de8cf.png",
+      "source_provenance": "built-in-imagegen",
+      "source_sha256": "90b3244bbf6dba6636243bf097ce9231433b9255b7645e89e280f2fc27bd634a",
+      "output_sha256": "90b3244bbf6dba6636243bf097ce9231433b9255b7645e89e280f2fc27bd634a",
+      "completed_at": "2026-05-08T18:15:02.912166+00:00",
+      "metadata": {
+        "width": 2172,
+        "height": 724,
+        "mode": "RGB",
+        "format": "PNG"
+      }
+    },
+    {
+      "id": "running-right",
+      "kind": "row-strip",
+      "status": "complete",
+      "prompt_file": "prompts/rows/running-right.md",
+      "input_images": [
+        {
+          "path": "references/layout-guides/running-right.png",
+          "role": "layout guide for 8 frame slots; use for spacing only, do not copy guide lines"
+        },
+        {
+          "path": "references/canonical-base.png",
+          "role": "canonical identity reference"
+        },
+        {
+          "path": "decoded/base.png",
+          "role": "approved base pet"
+        }
+      ],
+      "output_path": "decoded/running-right.png",
+      "depends_on": [
+        "base"
+      ],
+      "generation_skill": "$imagegen",
+      "requires_grounded_generation": true,
+      "allow_prompt_only_generation": false,
+      "identity_reference_paths": [
+        "references/canonical-base.png",
+        "decoded/base.png"
+      ],
+      "parallelizable_after": [
+        "base"
+      ],
+      "mirror_policy": {},
+      "recording_owner": "parent",
+      "source_path": "C:\\Users\\keverson.araujo\\.codex\\generated_images\\019e08ca-4780-7ea0-932f-ab60547ac52d\\ig_074376df1b7571040169fe2826e8cc819ba56d221ae229e099.png",
+      "source_provenance": "built-in-imagegen",
+      "source_sha256": "5f5458b5d468e9d3f9bb1e5447a090c627c33fe078c235e4a8a503207423db79",
+      "output_sha256": "5f5458b5d468e9d3f9bb1e5447a090c627c33fe078c235e4a8a503207423db79",
+      "completed_at": "2026-05-08T18:17:42.765803+00:00",
+      "metadata": {
+        "width": 2172,
+        "height": 724,
+        "mode": "RGB",
+        "format": "PNG"
+      }
+    },
+    {
+      "id": "running-left",
+      "kind": "row-strip",
+      "status": "complete",
+      "prompt_file": "prompts/rows/running-left.md",
+      "input_images": [
+        {
+          "path": "references/layout-guides/running-left.png",
+          "role": "layout guide for 8 frame slots; use for spacing only, do not copy guide lines"
+        },
+        {
+          "path": "references/canonical-base.png",
+          "role": "canonical identity reference"
+        },
+        {
+          "path": "decoded/base.png",
+          "role": "approved base pet"
+        },
+        {
+          "path": "decoded/running-right.png",
+          "role": "rightward gait reference for leftward row decision"
+        }
+      ],
+      "output_path": "decoded/running-left.png",
+      "depends_on": [
+        "base",
+        "running-right"
+      ],
+      "generation_skill": "$imagegen",
+      "requires_grounded_generation": true,
+      "allow_prompt_only_generation": false,
+      "identity_reference_paths": [
+        "references/canonical-base.png",
+        "decoded/base.png"
+      ],
+      "parallelizable_after": [
+        "base",
+        "running-right"
+      ],
+      "mirror_policy": {
+        "may_derive_from": "running-right",
+        "derivation": "horizontal-mirror",
+        "requires_explicit_approval": true,
+        "fallback_generation_skill": "$imagegen"
+      },
+      "recording_owner": "parent",
+      "source_path": "decoded\\running-right.png",
+      "source_provenance": "deterministic-mirror",
+      "derived_from": "running-right",
+      "source_sha256": "5f5458b5d468e9d3f9bb1e5447a090c627c33fe078c235e4a8a503207423db79",
+      "output_sha256": "2a24b594f4374a1d9bcff087da3da980397bd7def13a06cf76dd8d6325e13659",
+      "completed_at": "2026-05-08T18:17:58.741627+00:00",
+      "metadata": {
+        "width": 2172,
+        "height": 724,
+        "mode": "RGBA",
+        "format": "PNG"
+      },
+      "mirror_decision": {
+        "approved": true,
+        "approved_at": "2026-05-08T18:17:58.741627+00:00",
+        "note": "The pet has no text, logo, handed prop, or fixed side marking; the loose attached cable reads as a symmetric trailing prop, so horizontal mirroring preserves identity and leftward direction semantics."
+      }
+    },
+    {
+      "id": "waving",
+      "kind": "row-strip",
+      "status": "complete",
+      "prompt_file": "prompts/rows/waving.md",
+      "input_images": [
+        {
+          "path": "references/layout-guides/waving.png",
+          "role": "layout guide for 4 frame slots; use for spacing only, do not copy guide lines"
+        },
+        {
+          "path": "references/canonical-base.png",
+          "role": "canonical identity reference"
+        },
+        {
+          "path": "decoded/base.png",
+          "role": "approved base pet"
+        }
+      ],
+      "output_path": "decoded/waving.png",
+      "depends_on": [
+        "base"
+      ],
+      "generation_skill": "$imagegen",
+      "requires_grounded_generation": true,
+      "allow_prompt_only_generation": false,
+      "identity_reference_paths": [
+        "references/canonical-base.png",
+        "decoded/base.png"
+      ],
+      "parallelizable_after": [
+        "base"
+      ],
+      "mirror_policy": {},
+      "recording_owner": "parent",
+      "source_path": "C:\\Users\\keverson.araujo\\.codex\\generated_images\\019e08d0-465f-7d72-bb80-60b641178a32\\ig_0e0963f4f9a328df0169fe28d0c97c819bbc1ce772f50d6bdd.png",
+      "source_provenance": "built-in-imagegen",
+      "source_sha256": "057887f08e864e350cda49bc17dd9ffa420e0a42bbb181ab02e8136120a605f1",
+      "output_sha256": "057887f08e864e350cda49bc17dd9ffa420e0a42bbb181ab02e8136120a605f1",
+      "completed_at": "2026-05-08T18:20:41.494941+00:00",
+      "metadata": {
+        "width": 2043,
+        "height": 770,
+        "mode": "RGB",
+        "format": "PNG"
+      }
+    },
+    {
+      "id": "jumping",
+      "kind": "row-strip",
+      "status": "complete",
+      "prompt_file": "prompts/rows/jumping.md",
+      "input_images": [
+        {
+          "path": "references/layout-guides/jumping.png",
+          "role": "layout guide for 5 frame slots; use for spacing only, do not copy guide lines"
+        },
+        {
+          "path": "references/canonical-base.png",
+          "role": "canonical identity reference"
+        },
+        {
+          "path": "decoded/base.png",
+          "role": "approved base pet"
+        }
+      ],
+      "output_path": "decoded/jumping.png",
+      "depends_on": [
+        "base"
+      ],
+      "generation_skill": "$imagegen",
+      "requires_grounded_generation": true,
+      "allow_prompt_only_generation": false,
+      "identity_reference_paths": [
+        "references/canonical-base.png",
+        "decoded/base.png"
+      ],
+      "parallelizable_after": [
+        "base"
+      ],
+      "mirror_policy": {},
+      "recording_owner": "parent",
+      "source_path": "C:\\Users\\keverson.araujo\\.codex\\generated_images\\019e08d0-4782-7052-b61b-ebe0d540376f\\ig_0568736ba91ffe240169fe2969ce288199ad1d094c2dbbd890.png",
+      "source_provenance": "built-in-imagegen",
+      "source_sha256": "78b4ec84faa8b6d6ea3528766d0d5691d791d186c763cc964cffdf2bcd660e2e",
+      "output_sha256": "78b4ec84faa8b6d6ea3528766d0d5691d791d186c763cc964cffdf2bcd660e2e",
+      "completed_at": "2026-05-08T18:23:18.504905+00:00",
+      "metadata": {
+        "width": 2172,
+        "height": 724,
+        "mode": "RGB",
+        "format": "PNG"
+      }
+    },
+    {
+      "id": "failed",
+      "kind": "row-strip",
+      "status": "complete",
+      "prompt_file": "prompts/rows/failed.md",
+      "input_images": [
+        {
+          "path": "references/layout-guides/failed.png",
+          "role": "layout guide for 8 frame slots; use for spacing only, do not copy guide lines"
+        },
+        {
+          "path": "references/canonical-base.png",
+          "role": "canonical identity reference"
+        },
+        {
+          "path": "decoded/base.png",
+          "role": "approved base pet"
+        }
+      ],
+      "output_path": "decoded/failed.png",
+      "depends_on": [
+        "base"
+      ],
+      "generation_skill": "$imagegen",
+      "requires_grounded_generation": true,
+      "allow_prompt_only_generation": false,
+      "identity_reference_paths": [
+        "references/canonical-base.png",
+        "decoded/base.png"
+      ],
+      "parallelizable_after": [
+        "base"
+      ],
+      "mirror_policy": {},
+      "recording_owner": "parent",
+      "source_path": "C:\\Users\\keverson.araujo\\.codex\\generated_images\\019e08d0-4795-7481-8439-fd94eaa9e16f\\ig_06be5cc86ba89c990169fe297059c4819991459b54c48f8088.png",
+      "source_provenance": "built-in-imagegen",
+      "source_sha256": "6ddc6e6c510a0e246df41838036083e8bfce796fa43799f84ed35e4d8f3c4d5f",
+      "output_sha256": "6ddc6e6c510a0e246df41838036083e8bfce796fa43799f84ed35e4d8f3c4d5f",
+      "completed_at": "2026-05-08T18:23:03.574706+00:00",
+      "metadata": {
+        "width": 1863,
+        "height": 844,
+        "mode": "RGB",
+        "format": "PNG"
+      }
+    },
+    {
+      "id": "waiting",
+      "kind": "row-strip",
+      "status": "complete",
+      "prompt_file": "prompts/rows/waiting.md",
+      "input_images": [
+        {
+          "path": "references/layout-guides/waiting.png",
+          "role": "layout guide for 6 frame slots; use for spacing only, do not copy guide lines"
+        },
+        {
+          "path": "references/canonical-base.png",
+          "role": "canonical identity reference"
+        },
+        {
+          "path": "decoded/base.png",
+          "role": "approved base pet"
+        }
+      ],
+      "output_path": "decoded/waiting.png",
+      "depends_on": [
+        "base"
+      ],
+      "generation_skill": "$imagegen",
+      "requires_grounded_generation": true,
+      "allow_prompt_only_generation": false,
+      "identity_reference_paths": [
+        "references/canonical-base.png",
+        "decoded/base.png"
+      ],
+      "parallelizable_after": [
+        "base"
+      ],
+      "mirror_policy": {},
+      "recording_owner": "parent",
+      "source_path": "C:\\Users\\keverson.araujo\\.codex\\generated_images\\019e08d0-47a8-7e20-bdb8-52022fc60a1a\\ig_03fbb547db55f7850169fe28d60b38819a924d73c35d4d3167.png",
+      "source_provenance": "built-in-imagegen",
+      "source_sha256": "b1576ee10f221ceb0d8a38bf09136330fdbe65370d8008b901636b9382c83d7d",
+      "output_sha256": "b1576ee10f221ceb0d8a38bf09136330fdbe65370d8008b901636b9382c83d7d",
+      "completed_at": "2026-05-08T18:21:01.660175+00:00",
+      "metadata": {
+        "width": 1659,
+        "height": 948,
+        "mode": "RGB",
+        "format": "PNG"
+      }
+    },
+    {
+      "id": "running",
+      "kind": "row-strip",
+      "status": "complete",
+      "prompt_file": "prompts/rows/running.md",
+      "input_images": [
+        {
+          "path": "references/layout-guides/running.png",
+          "role": "layout guide for 6 frame slots; use for spacing only, do not copy guide lines"
+        },
+        {
+          "path": "references/canonical-base.png",
+          "role": "canonical identity reference"
+        },
+        {
+          "path": "decoded/base.png",
+          "role": "approved base pet"
+        }
+      ],
+      "output_path": "decoded/running.png",
+      "depends_on": [
+        "base"
+      ],
+      "generation_skill": "$imagegen",
+      "requires_grounded_generation": true,
+      "allow_prompt_only_generation": false,
+      "identity_reference_paths": [
+        "references/canonical-base.png",
+        "decoded/base.png"
+      ],
+      "parallelizable_after": [
+        "base"
+      ],
+      "mirror_policy": {},
+      "recording_owner": "parent",
+      "source_path": "C:\\Users\\keverson.araujo\\.codex\\generated_images\\019e08d4-bce5-7e60-be0a-7deba3dcf767\\ig_0dd366860478fc740169fe2a3e4abc8198baaac2b2d6d46051.png",
+      "source_provenance": "built-in-imagegen",
+      "source_sha256": "f50ae6cf20856e52f049092d112ec1cfb4647f5cf853c9321007864bd8a0a178",
+      "output_sha256": "f50ae6cf20856e52f049092d112ec1cfb4647f5cf853c9321007864bd8a0a178",
+      "completed_at": "2026-05-08T18:29:23.225345+00:00",
+      "metadata": {
+        "width": 2172,
+        "height": 724,
+        "mode": "RGB",
+        "format": "PNG"
+      }
+    },
+    {
+      "id": "review",
+      "kind": "row-strip",
+      "status": "complete",
+      "prompt_file": "prompts/rows/review.md",
+      "input_images": [
+        {
+          "path": "references/layout-guides/review.png",
+          "role": "layout guide for 6 frame slots; use for spacing only, do not copy guide lines"
+        },
+        {
+          "path": "references/canonical-base.png",
+          "role": "canonical identity reference"
+        },
+        {
+          "path": "decoded/base.png",
+          "role": "approved base pet"
+        }
+      ],
+      "output_path": "decoded/review.png",
+      "depends_on": [
+        "base"
+      ],
+      "generation_skill": "$imagegen",
+      "requires_grounded_generation": true,
+      "allow_prompt_only_generation": false,
+      "identity_reference_paths": [
+        "references/canonical-base.png",
+        "decoded/base.png"
+      ],
+      "parallelizable_after": [
+        "base"
+      ],
+      "mirror_policy": {},
+      "recording_owner": "parent",
+      "source_path": "C:\\Users\\keverson.araujo\\.codex\\generated_images\\019e08d4-bcf2-7653-be7f-08c7db535407\\ig_099d5f95bfbb492c0169fe2a0416f4819a89665355f0cf5f80.png",
+      "source_provenance": "built-in-imagegen",
+      "source_sha256": "2216d09c90ab80aa70430bd5908404a1b2cab5217b3a0d0e0865252acdbffcf5",
+      "output_sha256": "2216d09c90ab80aa70430bd5908404a1b2cab5217b3a0d0e0865252acdbffcf5",
+      "completed_at": "2026-05-08T18:29:23.524681+00:00",
+      "metadata": {
+        "width": 2172,
+        "height": 724,
+        "mode": "RGB",
+        "format": "PNG"
+      }
+    }
+  ],
+  "canonical_identity_reference": {
+    "path": "references\\canonical-base.png",
+    "source_job": "base",
+    "sha256": "68c8a6f0c689dda059a8b589829672ce8fc40a919c13d747c2a422a273d7a2d2",
+    "metadata": {
+      "width": 1204,
+      "height": 1306,
+      "mode": "RGB",
+      "format": "PNG"
+    }
+  }
+}

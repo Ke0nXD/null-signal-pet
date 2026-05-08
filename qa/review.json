@@ -1,0 +1,962 @@
+{
+  "ok": true,
+  "frames_root": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean",
+  "errors": [],
+  "warnings": [],
+  "rows": [
+    {
+      "state": "idle",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\idle\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18972,
+          "bbox": [
+            17,
+            5,
+            174,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 1,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\idle\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19061,
+          "bbox": [
+            17,
+            5,
+            174,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 2,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\idle\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19152,
+          "bbox": [
+            19,
+            5,
+            172,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 3,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\idle\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18956,
+          "bbox": [
+            16,
+            5,
+            176,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 4,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\idle\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18931,
+          "bbox": [
+            19,
+            5,
+            173,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 5,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\idle\\05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18932,
+          "bbox": [
+            18,
+            5,
+            174,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        }
+      ]
+    },
+    {
+      "state": "running-right",
+      "expected_frames": 8,
+      "actual_frames": 8,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\running-right\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19500,
+          "bbox": [
+            16,
+            5,
+            176,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 1,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\running-right\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19285,
+          "bbox": [
+            17,
+            5,
+            174,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 2,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\running-right\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18956,
+          "bbox": [
+            16,
+            5,
+            176,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 3,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\running-right\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19203,
+          "bbox": [
+            18,
+            5,
+            173,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 4,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\running-right\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 17535,
+          "bbox": [
+            16,
+            5,
+            175,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 5,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\running-right\\05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19032,
+          "bbox": [
+            12,
+            5,
+            179,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 6,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\running-right\\06.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 17889,
+          "bbox": [
+            23,
+            5,
+            169,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 7,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\running-right\\07.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19807,
+          "bbox": [
+            16,
+            5,
+            176,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        }
+      ]
+    },
+    {
+      "state": "running-left",
+      "expected_frames": 8,
+      "actual_frames": 8,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\running-left\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19807,
+          "bbox": [
+            16,
+            5,
+            176,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 1,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\running-left\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 17889,
+          "bbox": [
+            23,
+            5,
+            169,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 2,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\running-left\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19032,
+          "bbox": [
+            12,
+            5,
+            179,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 3,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\running-left\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 17535,
+          "bbox": [
+            16,
+            5,
+            175,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 4,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\running-left\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19203,
+          "bbox": [
+            18,
+            5,
+            173,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 5,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\running-left\\05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18956,
+          "bbox": [
+            16,
+            5,
+            176,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 6,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\running-left\\06.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19285,
+          "bbox": [
+            17,
+            5,
+            174,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 7,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\running-left\\07.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19500,
+          "bbox": [
+            16,
+            5,
+            176,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        }
+      ]
+    },
+    {
+      "state": "waving",
+      "expected_frames": 4,
+      "actual_frames": 4,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\waving\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20459,
+          "bbox": [
+            24,
+            5,
+            168,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 1,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\waving\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20913,
+          "bbox": [
+            19,
+            5,
+            173,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 2,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\waving\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20975,
+          "bbox": [
+            17,
+            5,
+            175,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 3,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\waving\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20494,
+          "bbox": [
+            23,
+            5,
+            168,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        }
+      ]
+    },
+    {
+      "state": "jumping",
+      "expected_frames": 5,
+      "actual_frames": 5,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\jumping\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 23866,
+          "bbox": [
+            6,
+            5,
+            185,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 1,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\jumping\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 21296,
+          "bbox": [
+            15,
+            5,
+            176,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 2,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\jumping\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22154,
+          "bbox": [
+            12,
+            5,
+            179,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 3,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\jumping\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20913,
+          "bbox": [
+            15,
+            5,
+            176,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 4,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\jumping\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19339,
+          "bbox": [
+            19,
+            5,
+            172,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        }
+      ]
+    },
+    {
+      "state": "failed",
+      "expected_frames": 8,
+      "actual_frames": 8,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\failed\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 17896,
+          "bbox": [
+            24,
+            5,
+            167,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 1,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\failed\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18393,
+          "bbox": [
+            21,
+            5,
+            170,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 2,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\failed\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 23175,
+          "bbox": [
+            11,
+            5,
+            180,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 3,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\failed\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 17170,
+          "bbox": [
+            5,
+            38,
+            187,
+            170
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 4,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\failed\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20782,
+          "bbox": [
+            19,
+            5,
+            172,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 5,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\failed\\05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 24654,
+          "bbox": [
+            5,
+            7,
+            187,
+            201
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 6,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\failed\\06.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 17939,
+          "bbox": [
+            31,
+            5,
+            160,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 7,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\failed\\07.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18757,
+          "bbox": [
+            23,
+            5,
+            168,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        }
+      ]
+    },
+    {
+      "state": "waiting",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\waiting\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19178,
+          "bbox": [
+            19,
+            5,
+            172,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 1,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\waiting\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19005,
+          "bbox": [
+            20,
+            5,
+            172,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 2,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\waiting\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18379,
+          "bbox": [
+            20,
+            5,
+            171,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 3,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\waiting\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18890,
+          "bbox": [
+            20,
+            5,
+            172,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 4,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\waiting\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18591,
+          "bbox": [
+            21,
+            5,
+            170,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 5,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\waiting\\05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18900,
+          "bbox": [
+            20,
+            5,
+            172,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        }
+      ]
+    },
+    {
+      "state": "running",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\running\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19718,
+          "bbox": [
+            16,
+            5,
+            175,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 1,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\running\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19852,
+          "bbox": [
+            14,
+            5,
+            178,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 2,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\running\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19998,
+          "bbox": [
+            22,
+            5,
+            170,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 3,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\running\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19517,
+          "bbox": [
+            18,
+            5,
+            174,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 4,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\running\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20692,
+          "bbox": [
+            8,
+            5,
+            184,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 5,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\running\\05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19699,
+          "bbox": [
+            18,
+            5,
+            173,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        }
+      ]
+    },
+    {
+      "state": "review",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\review\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19924,
+          "bbox": [
+            18,
+            5,
+            173,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 1,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\review\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20633,
+          "bbox": [
+            12,
+            5,
+            179,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 2,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\review\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18765,
+          "bbox": [
+            18,
+            5,
+            173,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 3,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\review\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19553,
+          "bbox": [
+            19,
+            5,
+            172,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 4,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\review\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19297,
+          "bbox": [
+            19,
+            5,
+            173,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 5,
+          "file": "C:\\Users\\keverson.araujo\\Documents\\Codex\\2026-05-08\\hatch-pet-c-users-keverson-araujo\\null-signal-run\\frames-clean\\review\\05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19021,
+          "bbox": [
+            20,
+            5,
+            172,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        }
+      ]
+    }
+  ]
+}
